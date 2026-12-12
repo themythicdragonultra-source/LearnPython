@@ -302,3 +302,55 @@
 #         elif "А" <= text[i] <= "Я":
 #             text[i] += chr(ord("а") + (ord(text[i]) - ord("a") + shift) % 33)
 # print(result)
+
+#=======================================================================
+# LESSON 6
+#=======================================================================
+
+# 3)
+# n, m = map(int, input().split())
+#
+# matrix = []
+# for i in range(n):
+#     row = list(map(int, input().split()))
+#     matrix.append(row)
+#
+# sum_el = 0
+# # for i in range(n):
+# #     for j in range(m):
+# #         sum_el += matrix[i][j]
+#
+# for i in matrix:
+#     sum_el += sum(i)
+#
+# print(sum_el)
+
+# 2)
+# n = int(input())
+# matrix = []
+#
+# for i in range(n):
+#     row = list(map(int, input().split()))
+#     matrix.append(row)
+#
+# for i in range(n):
+#     for j in range(i + 1, n):
+#         matrix[i][j] = 0
+#
+# for row in matrix:
+#     print(*row)
+
+# add)
+# n = int(input())
+# matrix = []
+#
+# for i in range(n):
+#     row = list(map(int, input().split()))
+#     matrix.append(row)
+#
+# for j in range(n):
+#     for j in range(i + 1, n):
+#         matrix[i][n - j - 1] = 0
+#
+# for row in matrix:
+#     print(*row)

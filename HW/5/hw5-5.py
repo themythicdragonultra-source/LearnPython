@@ -16,7 +16,7 @@ sent = sent.split()
 
 for i in sent:
     words += 1
-    if i[-1] == "." or i[-1] == "!" or i[-1] == "?":
+    if i[-1] == "." or i[-1] == "!" or i[-1] == "?": # if i in ".!?":
         sentences += 1
 
 result.append(words)

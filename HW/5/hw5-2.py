@@ -23,6 +23,17 @@ for i in sent:
             pastlen = len(i)
     else:
         pastlen = len(i)
-        
+
 print(winner)
+
+# альтернативное решение
+text = input()
+words = text.split()
+
+longest = ""
+for word in words:
+    if len(word) > len(longest):  # строго >, поэтому остаётся первое
+        longest = word
+
+print(longest)
         
