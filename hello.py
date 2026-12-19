@@ -348,9 +348,11 @@
 #     row = list(map(int, input().split()))
 #     matrix.append(row)
 #
-# for j in range(n):
+# for i in range(n):
 #     for j in range(i + 1, n):
 #         matrix[i][n - j - 1] = 0
 #
 # for row in matrix:
 #     print(*row)
+
+
