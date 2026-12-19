@@ -355,4 +355,70 @@
 # for row in matrix:
 #     print(*row)
 
+#=======================================================================
+# LESSON 7
+#=======================================================================
+
+# 1)
+# n, m = map(int, input().split())
+# matrix = []
+#
+# for i in range(n):
+#     row = list(map(int, input().split()))
+#     matrix.append(row)
+#
+# max_el = matrix[0][0]
+# for i in range(n):
+#     for j in range(m):
+#         if matrix[i][j] > max_el:
+#             max_el = matrix[i][j]
+#
+# for j in range(m):
+#     flag = False
+#     for i in range(n):
+#         if matrix[i][j] == max_el:
+#             flag = True
+#             break
+#
+#     if flag:
+#         for i in range (n):
+#             print(matrix[i][j], end=" ")
+#         print()
+
+# 2)
+# n = int(input())
+# matrix = []
+#
+# for i in range(n):
+#     row = []
+#     for j in range(n):
+#         row.append(abs(i - j))
+#     matrix.append(row)
+#
+# for el in matrix:
+#     print(*el)
+
+# 3)
+# n = int(input("Введите размер парраболы: "))
+# square = []
+#
+# for i in range(n):
+#     row = list(map(int, input().split()))
+#     square.append(row)
+#
+# for i in range(n):
+#     for j in range(n):
+#         square[j][i], square[i][j] = square[i][j], square[j][i]
+#
+# for element in square:
+#     print(*element)
+
+
+
+
+
+
+
+
+
 
