@@ -413,6 +413,85 @@
 # for element in square:
 #     print(*element)
 
+#=======================================================================
+# LESSON 8
+#=======================================================================
+
+# 1)
+n = int(input("Введите количество строк: "))
+
+matrix = []
+
+for i in range(n):
+
+    row = list(map(int, input().split()))
+    matrix.append(row)
+
+target = sum(matrix[0])
+good = True
+
+seen = set()
+
+for i in range(n):
+
+    for j in range(n):
+
+        seen.add(matrix[i][j])
+
+if seen != set(range(1, n * n + 1)):
+
+    good = False
+
+for i in range(n):
+
+    row_sum = 0
+
+    for j in range(n):
+
+        row_sum += matrix[i][j]
+
+    if row_sum != target:
+
+        good = False
+
+for j in range(n):
+
+    col_sum = 0
+
+    for i in range(n):
+
+        col_sum += matrix[i][j]
+
+    if col_sum != target:
+
+        good = False
+
+sum_d1 = 0
+sum_d2 = 0
+
+for i in range(n):
+
+    sum_d1 += matrix[i][i]
+    sum_d2 += matrix[i][n - i - 1]
+
+if sum_d1 != target or sum_d2 != target:
+
+    good = False
+
+if  good:
+
+    print("YES")
+
+else:
+
+    print("NO")
+
+
+
+
+
+
+
 
 
 
